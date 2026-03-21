@@ -359,9 +359,9 @@ const queries = [
   ["PARK", "1", "KA01", "bike"],
   ["PARK", "2", "KA02", "car"],
   ["PARK", "3", "KA03", "truck"],
-  ["PARK", "4", "KA04", "car"], // ❌ no space
+  ["PARK", "4", "KA04", "car"], 
   ["EXIT", "5", "KA02"],
-  ["PARK", "6", "KA04", "car"], // now should work
+  ["PARK", "6", "KA04", "car"],
   ["CHECK_AVAILABILITY", "medium"]
 ];
 console.log(solution(queries))
